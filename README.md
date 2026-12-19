@@ -2,7 +2,7 @@
 
 Interactive 3D personal portfolio website built with React, Three.js (`@react-three/fiber` & `@react-three/drei`), Tailwind CSS, and Framer Motion.
 
-**Live Demo:** [portfolio-liard-two-62.vercel.app](https://portfolio-liard-two-62.vercel.app)
+**Live Demo:** [janithe36-portfoliomahinder.vercel.app](https://janithe36-portfoliomahinder.vercel.app)
 
 ## Overview
 
