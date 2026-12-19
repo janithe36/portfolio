@@ -207,7 +207,7 @@ const projects = [
         color: "blue-text-gradient",
       },
       {
-        name: "TesorFlow",
+        name: "TensorFlow",
         color: "pink-text-gradient",
       },
       {
